@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*.pdf
+*.tex
+.venv/
+figures/

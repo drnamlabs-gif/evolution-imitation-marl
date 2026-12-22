@@ -1,0 +1,11 @@
+condition,label,regime_schedule,seed,generation,env_steps,best_fitness
+baldwin,win10,cyclic,9,0,50000,20.0
+baldwin,win10,cyclic,9,1,100000,10.0
+baldwin,win10,cyclic,9,2,150000,30.0
+baldwin,win10,cyclic,9,3,200000,20.0
+baldwin,win10,cyclic,9,4,250000,20.0
+baldwin,win10,cyclic,9,5,300000,20.0
+baldwin,win10,cyclic,9,6,350000,20.0
+baldwin,win10,cyclic,9,7,400000,10.0
+baldwin,win10,cyclic,9,8,450000,20.0
+baldwin,win10,cyclic,9,9,500000,10.0

@@ -1,0 +1,7 @@
+pettingzoo>=1.24
+gymnasium>=0.29
+numpy
+torch
+pandas
+scipy
+matplotlib

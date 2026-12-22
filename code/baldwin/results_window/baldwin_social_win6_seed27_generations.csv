@@ -1,0 +1,17 @@
+condition,label,regime_schedule,seed,generation,env_steps,best_fitness
+baldwin_social,win6,cyclic,27,0,30000,10.0
+baldwin_social,win6,cyclic,27,1,60000,10.0
+baldwin_social,win6,cyclic,27,2,90000,10.0
+baldwin_social,win6,cyclic,27,3,120000,10.0
+baldwin_social,win6,cyclic,27,4,150000,10.0
+baldwin_social,win6,cyclic,27,5,180000,20.0
+baldwin_social,win6,cyclic,27,6,210000,10.0
+baldwin_social,win6,cyclic,27,7,240000,20.0
+baldwin_social,win6,cyclic,27,8,270000,20.0
+baldwin_social,win6,cyclic,27,9,300000,20.0
+baldwin_social,win6,cyclic,27,10,330000,20.0
+baldwin_social,win6,cyclic,27,11,360000,10.0
+baldwin_social,win6,cyclic,27,12,390000,10.0
+baldwin_social,win6,cyclic,27,13,420000,20.0
+baldwin_social,win6,cyclic,27,14,450000,10.0
+baldwin_social,win6,cyclic,27,15,480000,10.0
